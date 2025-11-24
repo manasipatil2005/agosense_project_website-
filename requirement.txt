@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+sqlite-utils
+passlib[bcrypt]
+python-jose
+sqlalchemy
+python-dotenv
